@@ -1,0 +1,7 @@
+incident,category,resolution
+Claim stuck in Pending,Billing,Restart billing workflow
+Charge missing,Revenue,Rebuild charge
+Patient duplicate,Registration,Merge patient records
+Order not generated,Orders,Verify order interface
+Insurance inactive,Benefits,Update insurance eligibility
+Encounter missing,Billing,Verify encounter creation

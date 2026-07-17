@@ -1,0 +1,21 @@
+Billing Entity Check
+
+SELECT *
+FROM BILLING_ENTITY
+WHERE ACTIVE_IND = 1;
+
+-----------------------------------
+
+Charge Check
+
+SELECT *
+FROM CHARGE
+WHERE ENCNTR_ID = ?;
+
+-----------------------------------
+
+Bill Item Check
+
+SELECT *
+FROM BILL_ITEM
+WHERE ENCNTR_ID = ?;
